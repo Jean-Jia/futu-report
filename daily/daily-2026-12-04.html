@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CA客服运营日报 · 2026-12-04</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Zilla+Slab:wght@400;500;600&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#F5F0E8;font-family:'Crimson Pro',serif;min-height:100vh}
+.ppr-page{max-width:960px;margin:0 auto;padding:40px 56px 56px}
+.ppr-header{border-top:3px solid #2a2015;border-bottom:1px solid #c8bfaa;padding:20px 0 16px;margin-bottom:28px;display:grid;grid-template-columns:1fr auto;align-items:start}
+.ppr-kicker{font-family:'Zilla Slab',serif;font-size:10px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#8a7a60;margin-bottom:6px}
+.ppr-headline{font-family:'Zilla Slab',serif;font-size:32px;font-weight:600;color:#2a2015;line-height:1.1;letter-spacing:-.01em}
+.ppr-meta{text-align:right;font-size:12px;color:#8a7a60;line-height:1.8}
+.ppr-meta strong{color:#2a2015;font-family:'Zilla Slab',serif;font-weight:600}
+.ppr-summary{background:#EDE7D8;border:1px solid #C8BCA0;padding:14px 20px;margin-bottom:28px;display:flex;gap:32px;align-items:center}
+.ppr-summary-item{font-size:13px;color:#5a4e3a}
+.ppr-summary-item strong{color:#2a2015;font-weight:600}
+.ppr-summary-item.alert strong{color:#8B2020}
+.ppr-summary-sep{width:1px;background:#C8BCA0;align-self:stretch}
+.ppr-body{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.ppr-col-head{border-bottom:2px solid #2a2015;padding-bottom:8px;margin-bottom:20px}
+.ppr-col-label{font-family:'Zilla Slab',serif;font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#8a7a60;margin-bottom:3px}
+.ppr-col-title{font-family:'Zilla Slab',serif;font-size:18px;font-weight:600;color:#2a2015}
+.ppr-volume-line{font-size:13px;color:#5a4e3a;margin-bottom:18px}
+.ppr-volume-line strong{font-family:'Zilla Slab',serif;font-size:36px;color:#2a2015;font-weight:600;line-height:1}
+.ppr-metrics{width:100%;border-collapse:collapse;margin-bottom:20px;font-size:13px}
+.ppr-metrics tr{border-bottom:1px solid #DDD4C0}
+.ppr-metrics td{padding:7px 0;vertical-align:middle}
+.ppr-metrics td:first-child{color:#5a4e3a;width:50%}
+.ppr-metrics td:nth-child(2){font-family:'Zilla Slab',serif;font-weight:600;color:#2a2015;font-size:15px}
+.ppr-metrics td:last-child{text-align:right;font-size:11px;font-family:'DM Mono',monospace}
+.ppr-fail{color:#8B2020!important}.ppr-warn{color:#7A5C00!important}.ppr-pass{color:#1A4A1A!important}
+.ppr-status-fail{color:#8B2020;font-weight:600}.ppr-status-warn{color:#7A5C00}.ppr-status-pass{color:#1A4A1A}
+.ppr-sec{font-family:'Zilla Slab',serif;font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#8a7a60;margin-bottom:10px;margin-top:20px;padding-bottom:5px;border-bottom:1px solid #DDD4C0}
+.ppr-cat{padding:7px 0;border-bottom:1px solid #EDE7D8;display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:baseline;font-size:13px}
+.ppr-cat-name{color:#2a2015}.ppr-cat-dur{font-family:'DM Mono',monospace;font-size:12px;color:#5a4e3a}
+.ppr-cat-dur.high{color:#8B2020;font-weight:600}.ppr-cat-fr{font-size:11px;color:#8a7a60;font-family:'DM Mono',monospace}
+.ppr-cat-fr.low{color:#7A5C00}
+.ppr-agent{display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:4px;padding:6px 0;border-bottom:1px solid #EDE7D8;font-size:12px;align-items:baseline}
+.ppr-agent-name{font-family:'DM Mono',monospace;color:#2a2015;font-size:11px}
+.ppr-agent-cell{font-family:'DM Mono',monospace;color:#5a4e3a;font-size:11px}
+.ppr-agent-cell.flagged{color:#8B2020}
+.ppr-alert-block{margin-top:24px;border-top:2px solid #8B2020;padding-top:14px}
+.ppr-alert-block-title{font-family:'Zilla Slab',serif;font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#8B2020;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.ppr-alert-block-title::after{content:'';flex:1;height:1px;background:#DDC8C8}
+.ppr-alert-item{background:#F7EFEF;border-left:3px solid #8B2020;padding:10px 14px;margin-bottom:8px}
+.ppr-alert-item.warn{background:#F7F3E8;border-left-color:#7A5C00}
+.ppr-alert-item-label{font-family:'Zilla Slab',serif;font-size:11px;font-weight:600;color:#8B2020;letter-spacing:.06em;margin-bottom:5px;display:flex;align-items:baseline;gap:8px}
+.ppr-alert-item.warn .ppr-alert-item-label{color:#7A5C00}
+.ppr-alert-item-label span{font-family:'DM Mono',monospace;font-size:13px;font-weight:600}
+.ppr-alert-item-label em{font-style:normal;font-size:10px;font-weight:400;color:#aaa;font-family:'DM Mono',monospace}
+.ppr-alert-body{font-size:12.5px;color:#4a3020;line-height:1.7}
+.ppr-alert-body p{margin-bottom:4px}
+.ppr-alert-recs{margin-top:8px;padding-top:8px;border-top:1px dashed #D4B8B8;font-size:11.5px;color:#6a4040;font-style:italic;line-height:1.6}
+.ppr-alert-item.warn .ppr-alert-recs{border-color:#D4C890;color:#4a3a10}
+.ppr-ok-block{margin-top:24px;background:#EAF2EA;border:1px solid #B8D4B8;padding:12px 16px}
+.ppr-ok-block-title{font-family:'Zilla Slab',serif;font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#1A4A1A;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.ppr-ok-block-title::after{content:'';flex:1;height:1px;background:#B8D4B8}
+.ppr-ok-block p{font-size:12.5px;color:#2a4a2a;line-height:1.7;margin:0}
+.ppr-all-ok{display:inline-flex;align-items:center;gap:6px;background:#EAF2EA;color:#1A4A1A;border:1px solid #B8D4B8;padding:3px 10px;font-size:11px;letter-spacing:.06em;font-family:'Zilla Slab',serif;font-weight:600;margin-bottom:14px}
+</style>
+</head>
+<body>
+<div class="ppr-page">
+
+  <div class="ppr-header">
+    <div>
+      <div class="ppr-kicker">富途证券 · 客户服务部 · 日度简报</div>
+      <div class="ppr-headline">CA客服运营日报</div>
+    </div>
+    <div class="ppr-meta">
+      <div>日期 <strong>2026年12月4日</strong></div>
+      <div>制表时间 18:00 MYT</div>
+      <div>责任人 CS Operations</div>
+    </div>
+  </div>
+
+  <div class="ppr-summary">
+    <div class="ppr-summary-item alert">
+      <strong>在线咨询</strong> — 满意度、超赞占比、一次解决率未达标，需关注
+    </div>
+    <div class="ppr-summary-sep"></div>
+    <div class="ppr-summary-item alert">
+      <strong>电话服务</strong> — 平均通话时长需关注
+    </div>
+  </div>
+
+  <div class="ppr-body">
+
+    <!-- R1 在线咨询 -->
+    <div>
+      <div class="ppr-col-head">
+        <div class="ppr-col-label">R1 · 在线咨询</div>
+        <div class="ppr-col-title">Online Chat Service</div>
+      </div>
+      <div class="ppr-volume-line">今日咨询量 <strong>57.0</strong> 单</div>
+      <table class="ppr-metrics">
+<tr><td>30秒接通率</td><td class="ppr-pass">100.0%</td><td class="ppr-status-pass">↑ 达标 / 目标95%</td></tr>
+<tr><td>平均处理时长</td><td class="ppr-pass">12.36 min</td><td class="ppr-status-pass">↓ 达标 / 目标14.5min</td></tr>
+<tr><td>满意度</td><td class="ppr-fail">72.22%</td><td class="ppr-status-fail">↓ 未达标 / 目标90%</td></tr>
+<tr><td>超赞占比</td><td class="ppr-fail">72.0%</td><td class="ppr-status-fail">↓ 未达标 / 目标80%</td></tr>
+<tr><td>一次解决率</td><td class="ppr-fail">89.47%</td><td class="ppr-status-fail">↓ 未达标 / 目标95%</td></tr>
+</table>
+
+      <div class="ppr-sec">处理时长分类明细（Top 3）</div>
+      <div class="ppr-cat"><span class="ppr-cat-name">出金</span><span class="ppr-cat-dur high">20.58 min</span><span class="ppr-cat-fr">4单 · FR 100.0%</span></div>
+<div class="ppr-cat"><span class="ppr-cat-name">用户营销工具</span><span class="ppr-cat-dur">15.01 min</span><span class="ppr-cat-fr low">7单 · FR 85.71%</span></div>
+<div class="ppr-cat"><span class="ppr-cat-name">公司行动</span><span class="ppr-cat-dur">14.66 min</span><span class="ppr-cat-fr low">9单 · FR 55.56%</span></div>
+
+      <div class="ppr-sec">客服绩效明细</div>
+      <div class="ppr-agent" style="font-size:10px;color:#8a7a60;border-bottom:1px solid #c8bca0;padding-bottom:4px;margin-bottom:2px;"><span>姓名</span><span>工单/时长</span><span>满意度</span><span>解决率</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">maplekong</span><span class="ppr-agent-cell">22单 / 11.78</span><span class="ppr-agent-cell flagged">62.0%</span><span class="ppr-agent-cell flagged">77.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">jiaqinggoh</span><span class="ppr-agent-cell">15单 / 11.67</span><span class="ppr-agent-cell flagged">67.0%</span><span class="ppr-agent-cell flagged">93.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">nicolekhong</span><span class="ppr-agent-cell">14单 / 15.08</span><span class="ppr-agent-cell">100.0%</span><span class="ppr-agent-cell">100.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">joelooi</span><span class="ppr-agent-cell">3单 / 5.86</span><span class="ppr-agent-cell">100.0%</span><span class="ppr-agent-cell">100.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">heiditui</span><span class="ppr-agent-cell">2单 / 11.84</span><span class="ppr-agent-cell">—</span><span class="ppr-agent-cell">100.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">macariuschoo</span><span class="ppr-agent-cell">1单 / 17.98</span><span class="ppr-agent-cell">—</span><span class="ppr-agent-cell">100.0%</span></div>
+
+      <div class="ppr-alert-block"><div class="ppr-alert-block-title">异常分析</div><div class="ppr-alert-item"><div class="ppr-alert-item-label">满意度 <span>72.22%</span> <em>目标 90%</em></div><div class="ppr-alert-body"><p>公司行动类工单量占比最大（9单），但解决率仅55.6%且处理时长最长（14.7min），严重拉低整体满意度 用户营销工具类工单量第二（7单），解决率85.7%但仍未达标，处理时长15.0min为所有分类最高，影响客户体验 开户后咨询类处理时长10.6min、解决率85.7%，与营销工具类相似，存在效率与解决质量不匹配的问题 满意度72.2%与非常满意度72%均大幅低于目标，反映客服在问题解决后缺乏主动确认理解和满意度收尾的动作 公司行动类问题可能涉及平台规则不透明或流程复杂，客服知识储备不足导致解答错误或无法有效安抚</p></div><div class="ppr-alert-recs">针对公司行动类开展专项培训，梳理常见场景Q&amp;A话术，强化客服对公司行动流程、时效、规则的解释能力，提升解决率 建立Top 5业务分类的标准处理流程（SOP），设定各环节时长上限，减少用户营销工具和开户后咨询的超长处理时间 要求客服在每次解答完成后主动确认客户理解并引导满意度评价，话术如「请问我的解释清楚了吗？如果满意请点个超赞支持我」 按灯反馈产品团队：公司行动和用户营销工具的相关页面提示信息是否清晰完整，减少因信息不透明导致的重复咨询 Manager拉小群对齐公司行动跨团队流程（产品、清算、合规），确保客服端能获取准确、统一的答复口径 每日质检复盘重点抽取公司行动和用户营销工具类工单，分析未解决及不满意的根本原因，每周输出改善报告</div></div>
+<div class="ppr-alert-item"><div class="ppr-alert-item-label">超赞占比 <span>72.0%</span> <em>目标 80%</em></div><div class="ppr-alert-body"></div></div>
+<div class="ppr-alert-item"><div class="ppr-alert-item-label">一次解决率 <span>89.47%</span> <em>目标 95%</em></div><div class="ppr-alert-body"><p>公司行动（55.6%解决率，9单）：客户对公司行动（如股票拆分、合并、配股）的规则、时间节点、操作流程不清晰，客服解释不足或客户预期与平台处理时效存在偏差，导致约4单未解决。 用户营销工具（85.7%解决率，7单）：客户对营销工具（如Moomoo积分、奖励活动）的获得条件、发放时效、使用限制存在理解误差，客服未有效澄清或缺乏统一口径，造成约1单未解决。 开户后咨询（85.7%解决率，7单）：开户后客户对账户功能开通、入金流程、审核时效不明确，客服未能在首次咨询中完整解答或提供清晰指引，导致约1单重复进线。</p></div><div class="ppr-alert-recs">公司行动：梳理常见公司行动场景（拆股、合并、配股）制作FAQ话术卡，要求客服主动告知处理时效和预计到账时间，减少客户不确定性。 用户营销工具：统一营销活动规则话术模板，明确奖励发放条件和查询路径，客服结案前主动与客户确认理解一致，避免信息差。 开户后咨询：优化开户后首次触达内容，将高频问题（入金方式、审核时效）前置化，在线客服遇到此类咨询时提供「一次性解决清单」逐项确认。</div></div>
+</div>
+
+    </div>
+
+    <!-- R2 电话服务 -->
+    <div>
+      <div class="ppr-col-head">
+        <div class="ppr-col-label">R2 · 电话服务</div>
+        <div class="ppr-col-title">Phone Service</div>
+      </div>
+      <div class="ppr-volume-line">今日来电量 <strong>64.0</strong> 通</div>
+      
+      <table class="ppr-metrics">
+<tr><td>接通率</td><td class="ppr-pass">100.0%</td><td class="ppr-status-pass">↑ 达标 / 目标95%</td></tr>
+<tr><td>20秒接通率</td><td class="ppr-pass">95.31%</td><td class="ppr-status-pass">↑ 达标 / 目标80%</td></tr>
+<tr><td>平均通话时长</td><td class="ppr-fail">9.27 min</td><td class="ppr-status-fail">↑ 未达标 / 目标7.5min</td></tr>
+<tr><td>满意度</td><td class="ppr-pass">92.86%</td><td class="ppr-status-pass">↑ 达标 / 目标90%</td></tr>
+<tr><td>一次解决率</td><td class="ppr-pass">100.0%</td><td class="ppr-status-pass">↑ 达标 / 目标95%</td></tr>
+</table>
+
+      <div class="ppr-sec">来电分类明细（Top 3）</div>
+      <div class="ppr-cat"><span class="ppr-cat-name">交易</span><span class="ppr-cat-dur">15单</span><span class="ppr-cat-fr low">接通率 93.0%</span></div>
+<div class="ppr-cat"><span class="ppr-cat-name">平台</span><span class="ppr-cat-dur">13单</span><span class="ppr-cat-fr low">接通率 92.0%</span></div>
+<div class="ppr-cat"><span class="ppr-cat-name">营销</span><span class="ppr-cat-dur">6单</span><span class="ppr-cat-fr low">接通率 83.0%</span></div>
+
+      <div class="ppr-sec">客服绩效明细</div>
+      <div class="ppr-agent" style="font-size:10px;color:#8a7a60;border-bottom:1px solid #c8bca0;padding-bottom:4px;margin-bottom:2px;"><span>姓名</span><span>工单/时长</span><span>均值影响</span><span>满意度</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">qiengoh</span><span class="ppr-agent-cell">13单 / 18.93</span><span class="ppr-agent-cell" style='color:#7A5C00'>+0.85min</span><span class="ppr-agent-cell">100.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">mliu</span><span class="ppr-agent-cell">1单 / 15.18</span><span class="ppr-agent-cell">+0.04min</span><span class="ppr-agent-cell flagged">0.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">joelooi</span><span class="ppr-agent-cell">1单 / 12.33</span><span class="ppr-agent-cell">+0.02min</span><span class="ppr-agent-cell flagged">0.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">maychen</span><span class="ppr-agent-cell">1单 / 11.95</span><span class="ppr-agent-cell">+0.02min</span><span class="ppr-agent-cell flagged">0.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">总计</span><span class="ppr-agent-cell">74单 / 9.27</span><span class="ppr-agent-cell">—</span><span class="ppr-agent-cell">93.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">heiditui</span><span class="ppr-agent-cell">1单 / 8.57</span><span class="ppr-agent-cell">—</span><span class="ppr-agent-cell flagged">0.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">maplekong</span><span class="ppr-agent-cell">1单 / 4.17</span><span class="ppr-agent-cell">-0.03min</span><span class="ppr-agent-cell flagged">0.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">chenkahkit</span><span class="ppr-agent-cell">3单 / 6.62</span><span class="ppr-agent-cell">-0.05min</span><span class="ppr-agent-cell flagged">0.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">labreu</span><span class="ppr-agent-cell">2单 / 3.75</span><span class="ppr-agent-cell">-0.07min</span><span class="ppr-agent-cell flagged">0.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">pohgiapkhor</span><span class="ppr-agent-cell">2单 / 1.58</span><span class="ppr-agent-cell">-0.1min</span><span class="ppr-agent-cell flagged">0.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">yanshenlim</span><span class="ppr-agent-cell">24单 / 7.62</span><span class="ppr-agent-cell">-0.27min</span><span class="ppr-agent-cell flagged">86.0%</span></div>
+<div class="ppr-agent"><span class="ppr-agent-name">wyeloonlian</span><span class="ppr-agent-cell">25单 / 6.97</span><span class="ppr-agent-cell">-0.39min</span><span class="ppr-agent-cell">100.0%</span></div>
+
+      <div class="ppr-alert-block"><div class="ppr-alert-block-title">异常分析</div><div class="ppr-alert-item"><div class="ppr-alert-item-label">平均通话时长 <span>9.27 min</span> <em>目标 7.5min</em></div><div class="ppr-alert-body"><p>交易类通话量最高（15通），均值9.18min，对总时长贡献最大（137.7min），是拉高整体均值的首要业务场景。交易问题本身复杂度高，涉及下单、撤单、成交、持仓、行权等环节，坐席需实时排查并引导操作，天然耗时较长。 平台类通话量第二（13通），均值9.18min，总时长119.34min，仅次于交易。平台问题多涉及App操作指引、功能位置、系统报错排查，坐席需逐步引导客户截图、复现、切换网络等，沟通过程冗长。 营销类通话量6通，均值10.12min（超目标2.62min），总时长60.72min。营销咨询常涉及活动规则解释、奖励条件核对、参与资格确认等，客户疑点多、追问频繁，易拉长通话。 坐席qiengoh个人均值18.93min（13通），远超整体均值9.27min，拉高整体约0.85min，是影响均值的最关键个体因素。需检视其通话中是否存在流程执行问题（如未适时收束话题、未发等待话术、缺少结束语确认）或知识不足导致反复确认。</p></div><div class="ppr-alert-recs">针对交易类（15通，均值9.18min）：梳理Top 5高频交易咨询场景（如下单失败、持仓显示异常、期权行权疑问），制作标准化排查SOP卡片（含步骤话术和截图指引），培训坐席按SOP快速定位问题，减少无效沟通；同时针对复杂订单问题授予坐席&#x27;主动回电&#x27;权限，避免在线长时间等待客户操作。 针对平台类（13通，均值9.18min）：建立&#x27;平台问题常见快查手册&#x27;，涵盖登录异常、行情加载失败、图表显示错误等场景的标准引导路径，要求坐席在接通后2分钟内判断是否需要客户提供截图，并同步发送邮件模板让客户离线提供，减少在线等待。按灯反馈产品团队：对重复出现的App操作问题（如同一功能入口多次被问）提交优化需求。 针对营销类（6通，均值10.12min）：在活动上线前由质检团队撰写FAQ话术，明确边界条件（如新老客户定义、奖励发放时效、税费说明），并嵌入客服知识库，坐席可通过关键词一键调取标准答复，避免逐一翻查活动条款。 针对qiengoh个人表现（13通，均值18.93min）：质检调取其当日全部通话录音，重点检查是否有&#x27;未发送等待话术&#x27;&#x27;未做结束语确认&#x27;&#x27;话题发散未收束&#x27;等流程执行问题；安排1v1辅导，下发&#x27;通话时长控制技巧&#x27;培训材料（含适时打断、归纳确认、快速收束技巧），一周后抽查复检。</div></div>
+</div>
+
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
